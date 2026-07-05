@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ═══════════ EDIT ME: your name & description for search engines ═══════════ -->
+  <title>Tuan Firdaus — Software Developer</title>
+  <meta name="description" content="Portfolio of Tuan Firdaus, a software developer building modern web applications and scalable systems." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Cursor glow (desktop only) -->
+  <div class="cursor-glow" id="cursor-glow"></div>
+
+  <!-- ══════════════════════ NAVIGATION ══════════════════════ -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo"><span class="mono">&lt;</span>Trosdi<span class="mono">/&gt;</span></a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link"><span class="mono">01.</span> About</a></li>
+        <li><a href="#skills" class="nav-link"><span class="mono">02.</span> Skills</a></li>
+        <li><a href="#projects" class="nav-link"><span class="mono">03.</span> Projects</a></li>
+        <li><a href="#contact" class="nav-link"><span class="mono">04.</span> Contact</a></li>
+        <li><a href="#contact" class="btn btn-outline btn-sm">Hire Me</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════ HERO ══════════════════════ -->
+  <header class="hero" id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-content">
+      <p class="hero-greeting mono">Hi, my name is</p>
+      <!-- ═══════════ EDIT ME: your name ═══════════ -->
+      <h1 class="hero-name">Tuan Firdaus <span class="accent-dot">.</span></h1>
+      <h2 class="hero-role">I'm a <span class="typed" id="typed"></span><span class="typed-cursor">|</span></h2>
+      <p class="hero-tagline">
+        I craft clean, performant software — from pixel-perfect interfaces
+        to the systems that power them.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll down">
+      <span class="scroll-hint-mouse"><span class="scroll-hint-wheel"></span></span>
+      <span class="mono">scroll</span>
+    </a>
+  </header>
+
+  <main>
+    <!-- ══════════════════════ ABOUT ══════════════════════ -->
+    <section class="section" id="about">
+      <div class="section-inner">
+        <h2 class="section-title reveal"><span class="mono section-num">01.</span> About Me</h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <!-- ═══════════ EDIT ME: write your own story here ═══════════ -->
+            <p>
+              Hello! I'm a software developer who enjoys building things that live on
+              the internet and beyond. My journey started with curiosity about how
+              software works under the hood — and it turned into a career of designing,
+              building and shipping products people actually use.
+            </p>
+            <p>
+              I focus on writing <strong>clean, maintainable code</strong> and building
+              <strong>scalable systems</strong>. Whether it's a snappy front-end, a
+              resilient API, or automating a painful workflow, I love turning complex
+              problems into simple, elegant solutions.
+            </p>
+            <p>
+              When I'm not coding, you'll find me exploring new technologies,
+              contributing to side projects, and levelling up my craft.
+            </p>
+          </div>
+          <div class="about-stats reveal">
+            <!-- ═══════════ EDIT ME: your numbers ═══════════ -->
+            <div class="stat-card tilt">
+              <span class="stat-number" data-count="3">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Years of Experience</span>
+            </div>
+            <div class="stat-card tilt">
+              <span class="stat-number" data-count="20">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Projects Completed</span>
+            </div>
+            <div class="stat-card tilt">
+              <span class="stat-number" data-count="10">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Technologies Mastered</span>
+            </div>
+            <div class="stat-card tilt">
+              <span class="stat-number" data-count="99">0</span><span class="stat-plus">%</span>
+              <span class="stat-label">Commitment to Quality</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ SKILLS ══════════════════════ -->
+    <section class="section" id="skills">
+      <div class="section-inner">
+        <h2 class="section-title reveal"><span class="mono section-num">02.</span> Skills &amp; Technologies</h2>
+        <p class="section-sub reveal">The tools I reach for to bring ideas to life.</p>
+        <!-- ═══════════ EDIT ME: add/remove skill chips freely — each <li> is one chip ═══════════ -->
+        <div class="skills-grid">
+          <div class="skill-card tilt reveal">
+            <div class="skill-icon">⚡</div>
+            <h3>Frontend</h3>
+            <ul class="chip-list">
+              <li>JavaScript (ES6+)</li>
+              <li>TypeScript</li>
+              <li>React</li>
+              <li>HTML5 / CSS3</li>
+              <li>Tailwind CSS</li>
+              <li>Three.js</li>
+            </ul>
+          </div>
+          <div class="skill-card tilt reveal">
+            <div class="skill-icon">🛠️</div>
+            <h3>Backend</h3>
+            <ul class="chip-list">
+              <li>Node.js</li>
+              <li>Python</li>
+              <li>Java</li>
+              <li>REST APIs</li>
+              <li>GraphQL</li>
+              <li>Microservices</li>
+            </ul>
+          </div>
+          <div class="skill-card tilt reveal">
+            <div class="skill-icon">🗄️</div>
+            <h3>Database &amp; Cloud</h3>
+            <ul class="chip-list">
+              <li>PostgreSQL</li>
+              <li>MongoDB</li>
+              <li>Redis</li>
+              <li>AWS</li>
+              <li>Docker</li>
+              <li>Kubernetes</li>
+            </ul>
+          </div>
+          <div class="skill-card tilt reveal">
+            <div class="skill-icon">🚀</div>
+            <h3>Tools &amp; Practices</h3>
+            <ul class="chip-list">
+              <li>Git / GitHub</li>
+              <li>CI/CD</li>
+              <li>Testing</li>
+              <li>Agile / Scrum</li>
+              <li>Linux</li>
+              <li>System Design</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ PROJECTS ══════════════════════ -->
+    <section class="section" id="projects">
+      <div class="section-inner">
+        <h2 class="section-title reveal"><span class="mono section-num">03.</span> Featured Projects</h2>
+        <p class="section-sub reveal">A selection of things I've built. Each card is a template — swap in your own work.</p>
+
+        <!-- ═══════════ EDIT ME: duplicate/edit these cards for your real projects.
+             Change the emoji, title, description, tech tags, and the two links. ═══════════ -->
+        <div class="projects-grid">
+
+          <article class="project-card tilt reveal">
+            <div class="project-banner banner-1"><span class="project-emoji">🛒</span></div>
+            <div class="project-body">
+              <h3 class="project-title">E-Commerce Platform</h3>
+              <p class="project-desc">
+                A full-stack e-commerce platform with product search, cart,
+                secure checkout and an admin dashboard for inventory management.
+              </p>
+              <ul class="project-tags mono">
+                <li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Stripe</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" aria-label="Source code">↗ Code</a>
+                <a href="#" aria-label="Live demo">↗ Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card tilt reveal">
+            <div class="project-banner banner-2"><span class="project-emoji">📊</span></div>
+            <div class="project-body">
+              <h3 class="project-title">Real-Time Analytics Dashboard</h3>
+              <p class="project-desc">
+                Live data visualization dashboard streaming metrics over WebSockets,
+                with configurable charts and alerting.
+              </p>
+              <ul class="project-tags mono">
+                <li>TypeScript</li><li>WebSocket</li><li>D3.js</li><li>Redis</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" aria-label="Source code">↗ Code</a>
+                <a href="#" aria-label="Live demo">↗ Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card tilt reveal">
+            <div class="project-banner banner-3"><span class="project-emoji">🤖</span></div>
+            <div class="project-body">
+              <h3 class="project-title">AI Chat Assistant</h3>
+              <p class="project-desc">
+                A conversational assistant integrating LLM APIs with retrieval-augmented
+                generation over private documents.
+              </p>
+              <ul class="project-tags mono">
+                <li>Python</li><li>FastAPI</li><li>Claude API</li><li>Vector DB</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" aria-label="Source code">↗ Code</a>
+                <a href="#" aria-label="Live demo">↗ Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card tilt reveal">
+            <div class="project-banner banner-4"><span class="project-emoji">📱</span></div>
+            <div class="project-body">
+              <h3 class="project-title">Task Management App</h3>
+              <p class="project-desc">
+                A collaborative kanban-style task manager with drag-and-drop,
+                real-time sync, and offline support.
+              </p>
+              <ul class="project-tags mono">
+                <li>React</li><li>Firebase</li><li>PWA</li><li>Tailwind</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" aria-label="Source code">↗ Code</a>
+                <a href="#" aria-label="Live demo">↗ Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card tilt reveal">
+            <div class="project-banner banner-5"><span class="project-emoji">🔐</span></div>
+            <div class="project-body">
+              <h3 class="project-title">API Gateway &amp; Auth Service</h3>
+              <p class="project-desc">
+                A lightweight API gateway with JWT authentication, rate limiting
+                and request logging for microservice architectures.
+              </p>
+              <ul class="project-tags mono">
+                <li>Node.js</li><li>JWT</li><li>Docker</li><li>Nginx</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" aria-label="Source code">↗ Code</a>
+                <a href="#" aria-label="Live demo">↗ Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card tilt reveal">
+            <div class="project-banner banner-6"><span class="project-emoji">🌐</span></div>
+            <div class="project-body">
+              <h3 class="project-title">This Portfolio Website</h3>
+              <p class="project-desc">
+                An interactive 3D portfolio built with Three.js — mouse-reactive
+                particle field, floating geometry, and scroll-driven animations.
+              </p>
+              <ul class="project-tags mono">
+                <li>Three.js</li><li>WebGL</li><li>Vanilla JS</li><li>CSS3</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" aria-label="Source code">↗ Code</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ CONTACT ══════════════════════ -->
+    <section class="section" id="contact">
+      <div class="section-inner contact-inner">
+        <h2 class="section-title reveal"><span class="mono section-num">04.</span> Get In Touch</h2>
+        <p class="contact-text reveal">
+          I'm currently open to new opportunities and interesting projects.
+          Whether you have a question, a proposal, or just want to say hi —
+          my inbox is always open.
+        </p>
+        <!-- ═══════════ EDIT ME: your email and social links ═══════════ -->
+        <a href="mailto:trosdi@nextlabs.com" class="btn btn-primary btn-lg reveal">Say Hello 👋</a>
+        <div class="socials reveal">
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+          <span class="dot">·</span>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+          <span class="dot">·</span>
+          <a href="mailto:trosdi@nextlabs.com" aria-label="Email">trosdi@nextlabs.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="mono">Designed &amp; built by Tuan Firdaus</p>
+  </footer>
+
+  <!-- Three.js (UMD build — works when opening index.html directly from disk) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
